@@ -1,0 +1,32 @@
+# Nothing of the two original games, ever
+GData/
+EData/
+MDATA/
+xwa_data/
+FLIGHTMODELS/
+RESDATA/
+*.DAT
+*.SPT
+*.LFD
+*.OPT
+*.TIE
+
+# Bought and downloaded packs stay on the PC
+TEXTURES AND SHADERS/
+MODELS AND BRIDGES/
+AUDIO VOICE SFX/
+DATABASE AND LORE/Books/
+DATABASE AND LORE/BOOK REFERENCE/
+DATABASE AND LORE/Original games/
+
+# Builds, saves, keys
+.cache/
+target/
+dist/
+saves/
+*.exe
+*.dll
+*.zip
+*.7z
+*.env
+*key*.txt
