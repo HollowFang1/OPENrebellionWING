@@ -13,6 +13,10 @@ Star Wars belongs to Lucasfilm and Disney. This is a free fan project without an
 | macroquad | window and drawing of the ground game | MIT or Apache 2.0 |
 | three.js, meshoptimizer | inside the NPC Maker | MIT |
 
+## AI
+
+Most of the new code, the tools and the texts of these pages were written with Claude (Anthropic), directed and tested by the maker of this mod.
+
 ## 3D people, droids and beasts
 
 All from Sketchfab, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changed by us: fewer triangles, new poses, some new clothes.

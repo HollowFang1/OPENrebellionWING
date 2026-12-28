@@ -164,6 +164,10 @@ What each one does is in [SYSTEMS.md](SYSTEMS.md#shaders). The 3D battles use th
 
 Nothing is called finished until it has been played. The open list, step by step, is in [PLANS.md](PLANS.md).
 
+## Made with AI
+
+This mod is made by one person together with an AI. The ideas, the direction, the choice of what goes in and the play-testing are human. Most of the new code, the tools and these pages were written by Claude, an AI made by Anthropic. The two programs it builds on, Open Rebellion and OpenXWA, are the work of their own authors, and so are the models, textures and fonts named in [CREDITS.md](CREDITS.md).
+
 ## What you will need later
 
 Windows 10 or 11 and a graphics card with Vulkan. For the galaxy and the battles also your own copies of *Star Wars Rebellion* and *X-Wing Alliance*. No file of either game is or will be in this repository.
