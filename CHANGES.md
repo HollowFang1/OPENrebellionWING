@@ -4,7 +4,7 @@
 
 New things are on top. **Next build** means written and checked by automatic tests, but not played yet.
 
-## Next build (versions 103 to 111)
+## Next build (versions 103 to 112)
 
 **People**
 - Guests in the cantina sit on stools, talk, lift their cups and drink. One sleeps against the wall. A shot makes them run.
@@ -15,6 +15,8 @@ New things are on top. **Next build** means written and checked by automatic tes
 - Things with states: shoot a box and it opens.
 
 **Galaxy**
+- People and ships on their way are shown: a shuttle with a timer between planet and ship, moving stars and the days left in hyperspace.
+- A travelling fleet or person can be told to stop at the next world on the way. Nobody in hyperspace can be reached otherwise.
 - Characters answer with their voices.
 - Missions can be cancelled, kept going or tried again.
 - Fonts put right, and the side tray no longer moves the galaxy.
