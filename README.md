@@ -50,6 +50,26 @@ A battle on the star map can be fought in 3D and comes back with its result. You
 
 <p align="center"><img src="images/bridge.jpg" alt="A bridge with consoles, crew pits and screens"></p>
 
+**On the bridge during a battle.** Mon Calamari cruiser, Star Destroyer, Nebulon-B frigate and Super Star Destroyer:
+
+<p align="center"><img src="images/bridges_in_battle.jpg" alt="Four bridges seen from the captain's place, a banded planet outside the windows"></p>
+
+**The way into a battle** depends on who fights where. If only fighters defend a world, you climb from the ground, with that world's weather on the glass:
+
+<p align="center"><img src="images/climb_from_planet.gif" width="480" alt="The view through a fighter's canopy: rain on the glass, then blue sky turning dark"></p>
+
+If ships defend it, they leave their orbit, and the fleets meet before you take command:
+
+<p align="center"><img src="images/way_into_battle.gif" width="480" alt="A planet falls away below, then a Mon Calamari cruiser and a Star Destroyer meet"></p>
+
+[Watch the whole way as a video](video/into_battle.mp4) (65 seconds, no sound). All of it was filmed in the running game.
+
+<p align="center"><img src="images/star_destroyer_opening.jpg" width="720" alt="A Star Destroyer passes the camera, a banded planet behind it"></p>
+
+**Rather fight in 2D?** The classic battle window has two looks, Classic and Advanced. In Advanced, fighters are small 3D ships in front of gas clouds and stars:
+
+<p align="center"><img src="images/battle_2d_advanced.jpg" width="640" alt="The 2D battle window with X-wings and a Star Destroyer"></p>
+
 - 13 bridges with consoles.
 - 22 lighter ship models made for close views, for example the new Corellian Corvette:
 

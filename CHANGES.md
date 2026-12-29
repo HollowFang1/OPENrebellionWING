@@ -4,6 +4,25 @@
 
 New things are on top. **Next build** means written and checked by automatic tests, but not played yet.
 
+## Version 123 (29 December 2026)
+
+Built, and tested by letting the game fight battles on its own.
+
+**Fixed**
+- 3D battles fell back to the 2D window. An earlier repair of dark faces had left 22 ship models without valid collision data. All of them were written again and checked. A damaged model no longer ends a battle.
+- A battle with only fighters defending a planet now starts in 3D, with the climb from the ground.
+- Fighters in the 2D battle were only dots. They are small 3D ships now.
+
+**New**
+- 2D battle in two looks: Classic and Advanced, with gas clouds and stars.
+- 2D battles get the way there too: hyperspace, climb from the planet, or leaving orbit.
+- A new options page turns each of these ways on or off, and also the travel lines, the shuttle picture and the mission hologram.
+- A light runs along the travel lines on the star map.
+
+**Not tested in play yet**
+- The planet in the mission window as a blue hologram.
+- The shuttle over the picture in the fleet window.
+
 ## Next build (versions 103 to 112)
 
 **People**
